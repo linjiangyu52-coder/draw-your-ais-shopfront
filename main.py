@@ -317,6 +317,9 @@ def draw():
         fill_circle(x, y, r, mix(WHITE, SKY_MID, 0.35))
     for x, y, r in ((52, 180, 9), (548, 210, 10), (70, 330, 7), (532, 360, 7)):
         star(x, y, r, AMBER_L)
+    # crescent moon in the top-right corner, clear of the sign board
+    fill_circle(566, 54, 16, AMBER_L)
+    fill_circle(575, 47, 14, SKY_TOP)
 
     # pavement
     fill_rect(0, 648, W, 152, PAVE)
